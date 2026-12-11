@@ -1,0 +1,15 @@
+{
+  "name": "yatra-ai-app",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "Frontend",
+    "Backend"
+  ],
+  "scripts": {
+    "dev": "npm run build && node Backend/server.js",
+    "build": "cd Frontend && npm run build",
+    "start": "node Backend/server.js",
+    "lint": "cd Frontend && npm run lint"
+  }
+}
